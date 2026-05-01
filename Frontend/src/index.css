@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+body{
+  @apply bg-slate-950 text-white overflow-x-hidden;
+  background:
+    radial-gradient(circle at top left,#1d4ed8 0%,transparent 30%),
+    radial-gradient(circle at top right,#dc2626 0%,transparent 30%),
+    linear-gradient(to bottom right,#020617,#111827,#1e293b);
+}
+
+.btn-primary{
+  @apply px-5 py-3 rounded-xl text-white font-semibold shadow-xl transition duration-300 hover:scale-110 active:scale-95;
+  background: linear-gradient(to right,#2563eb,#1d4ed8);
+}
+
+.btn-danger{
+  @apply px-5 py-3 rounded-xl text-white font-semibold shadow-xl transition duration-300 hover:scale-110 active:scale-95;
+  background: linear-gradient(to right,#dc2626,#ef4444);
+}
+
+.btn-gold{
+  @apply px-5 py-3 rounded-xl text-white font-semibold shadow-xl transition duration-300 hover:scale-110 active:scale-95;
+  background: linear-gradient(to right,#f59e0b,#facc15);
+}
+
+.card{
+  @apply bg-white/10 backdrop-blur-md border border-white/10 rounded-2xl shadow-2xl p-5 transition duration-300 hover:-translate-y-2;
+}
+
+.input{
+  @apply w-full px-4 py-3 rounded-xl border border-white/20 bg-white/10 text-white placeholder:text-slate-300 outline-none focus:ring-2 focus:ring-blue-500;
+}
+
+.fade-in{
+  animation: fade .7s ease;
+}
+
+.pop{
+  animation: pop .4s ease;
+}
+
+@keyframes fade{
+  from{opacity:0;transform:translateY(25px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+@keyframes pop{
+  0%{transform:scale(.8)}
+  100%{transform:scale(1)}
+}
